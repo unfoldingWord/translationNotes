@@ -94,6 +94,13 @@
   "morphology": "Morfologi:",
   "strongs": "Strongs:",
   "lexicon": "Lexicon:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "noun": "Kata Benda",
   "substantive_adj": "Substantif adj.",
   "predicate_adj": "Predikat adj.",
