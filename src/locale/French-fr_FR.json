@@ -94,6 +94,13 @@
   "morphology": "Morphologie",
   "strongs": "Strong",
   "lexicon": "Lexique",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "noun": "Nom",
   "substantive_adj": "adjectif substantif",
   "predicate_adj": "Adjectif prédicat",

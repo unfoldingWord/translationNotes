@@ -94,6 +94,13 @@
   "morphology": "ರೋಪವಿಜ್ಞಾನ:",
   "strongs": "ಸ್ಟ್ರಾಂಗ್ಸ್:",
   "lexicon": "ಶಬ್ದ ಭಂಡಾರ:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "noun": "ನಾಮಪದ",
   "substantive_adj": "ವಸ್ತುವಿನ ವಿಶೇಷಣ.",
   "predicate_adj": "ಪ್ರತಿಪಾದಿಸುವ ವಿಶೇಷಣ",

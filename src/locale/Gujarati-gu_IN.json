@@ -94,6 +94,13 @@
   "morphology": "મોર્ફોલોજી:",
   "strongs": "પ્રબળ:",
   "lexicon": "લેક્સિકોન:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "noun": "નામ",
   "substantive_adj": "મૂળ વિશેષણ.",
   "predicate_adj": "વિષયના ગુણલક્ષણનું વિશેષણ.",

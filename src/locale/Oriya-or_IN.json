@@ -94,6 +94,13 @@
   "morphology": "ପଦବିଜ୍ଞାନ:",
   "strongs": "ଷ୍ଟ୍ରଙ୍ଗ୍ସ:",
   "lexicon": "ଶବ୍ଦକୋଷ:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "noun": "ବିଶେଷ୍ୟ",
   "substantive_adj": "ପ୍ରକୃତ ବିଶେଷଣ",
   "predicate_adj": "ବିଧେୟ ବିଶେଷଣ",
